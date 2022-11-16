@@ -12,4 +12,23 @@ Esta seção tem por objetivo documentar o projeto referente ao trabalho de conc
 
 
 ## 1.3 VISÃO GERAL DA SOLUÇÃO
- É proposto o desenvolvimento de um sistema de estudos, que vai organizar as disciplinas e conteúdos estudados, a estudar e a revisar, criar cronogramas, atividades e simulados personalizados e unificar a organização dos estudos. O objetivo do sistema é tonar mais rápido o processo de estudo e garantir menos desgaste do aluno até o alcance dos objetivos, ao mesmo tempo possibilitar melhor controle das de desempenho por parte do estudante e/ou da instituição. Deverão ser gerados os seguintes relatórios: desempenho de estudo por conteúdo e disciplina, que serão analisados por meio de atividades, simulados e quizes. O sistema deverá permitir o acesso de informações de desempenho dos alunos às respectivas instituições vinculadas. Após a contratação da plataforma, o cliente possui 7 dias para teste gratuito.
+· É proposto o desenvolvimento de um sistema de estudos, que vai organizar as disciplinas e conteúdos estudados, a estudar e a revisar, criar cronogramas, atividades e simulados personalizados e unificar a organização dos estudos. O objetivo do sistema é tonar mais rápido o processo de estudo e garantir menos desgaste do aluno até o alcance dos objetivos, ao mesmo tempo possibilitar melhor controle das de desempenho por parte do estudante e/ou da instituição. Deverão ser gerados os seguintes relatórios: desempenho de estudo por conteúdo e disciplina, que serão analisados por meio de atividades, simulados e quizes. O sistema deverá permitir o acesso de informações de desempenho dos alunos às respectivas instituições vinculadas. Após a contratação da plataforma, o cliente possui 7 dias para teste gratuito.
+
+
+# 2 DETALHAMENTO DO PROCESSO DE DESENVOLVIMENTO DE SOFTWARE
+![alt text](https://github.com/pjuliaa/Imagens/blob/main/Trello.png)
+
+# 3 ESPECIFICAÇÃO DE REQUISITOS
+
+Esta seção descreve, de forma organizada os itens que caracterizam a finalidade de uso do sistema como, por exemplo, os atores, os requisitos funcionais (RFs), os requisitos não funcionais (RNFs), as regras de negócio (RNs) e o diagrama de casos de uso. O objetivo do documento é fornecer aos desenvolvedores as informações necessárias para o projeto e implementação, assim como para a realização dos testes e homologação da aplicação.
+
+A prioridade de cada RF e RNF pode ser classificada como “essencial”, “importante” e “desejável”, de acordo com a descrição abaixo:
+
+· Essencial: Um RF ou RNF essencial, se não for atendido, impede que a aplicação entre em funcionamento. RFs ou RNFs essenciais são imprescindíveis, isto é, têm de ser implementados impreterivelmente.
+
+· Importante: Se um RF ou RNF importante não for atendido, a aplicação pode até entrar em funcionamento, mas de forma não satisfatória. RFs ou RNFs importantes deveriam ser implementados, mas, se não forem, não impedirão a implantação e utilização da aplicação.
+
+· Desejável: Um RF ou RNF desejável, por fim, é aquele cuja ausência de implementação não compromete a operacionalização da aplicação, isto é, a aplicação pode funcionar de forma satisfatória mesmo sem sua implementação. Esses RFs ou RNFs podem ser deixados para versões posteriores da solução, caso não haja tempo hábil para implementá-los na versão que está sendo especificada.
+
+## 3.1 ATORES
+
