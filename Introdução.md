@@ -42,5 +42,31 @@ A prioridade de cada RF e RNF pode ser classificada como “essencial”, “imp
 | ---------------- |
 |**Prioridade:** ( ) Desejável ( x ) Essencial ( ) Importante|
 
+|RF02-O sistema deve permitir o cadastro de conta estudantil para acessar o sistema|
+| ---------------- |
+|**Prioridade:** ( ) Desejável ( x ) Essencial ( ) Importante|
 
+|RF03-O sistema deve permitir a autenticação de conta institucional para acessar o sistema|
+| ---------------- |
+|**Prioridade:** ( ) Desejável ( x ) Essencial ( ) Importante|
+
+|RF04-O sistema deve permitir a autenticação de conta estudantil para acessar o sistema|
+| ---------------- |
+|**Prioridade:** ( ) Desejável ( x ) Essencial ( ) Importante|
+
+|RF05-O sistema deve permitir o acesso de informações de desempenho dos alunos por meio da conta instituição contratante|
+| ---------------- |
+|**Prioridade:** ( x ) Desejável ( ) Essencial ( ) Importante|
+
+|RF06-O sistema deve permitir a contratação de conta institucional pela plataforma via Pix, boleto, e cartão de crédito|
+| ---------------- |
+|**Prioridade:** ( ) Desejável ( x ) Essencial ( ) Importante|
+
+|RF07-O sistema deve permitir a contratação de conta estudantil pela plataforma via Pix, boleto, e cartão de crédito|
+| ---------------- |
+|**Prioridade:** ( ) Desejável ( x ) Essencial ( ) Importante|
+
+|RF08-O sistema deve permitir que sejam feitos relatórios estatísticos de desempenho estudantil por meio quiz|
+| ---------------- |
+|**Prioridade:** ( ) Desejável ( ) Essencial ( x ) Importante|
 
