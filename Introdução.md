@@ -31,4 +31,16 @@ A prioridade de cada RF e RNF pode ser classificada como “essencial”, “imp
 · Desejável: Um RF ou RNF desejável, por fim, é aquele cuja ausência de implementação não compromete a operacionalização da aplicação, isto é, a aplicação pode funcionar de forma satisfatória mesmo sem sua implementação. Esses RFs ou RNFs podem ser deixados para versões posteriores da solução, caso não haja tempo hábil para implementá-los na versão que está sendo especificada.
 
 ## 3.1 ATORES
+| **Ator** | **Descrição** |
+| ----------- | ----------- |
+| Instituição | Instituições de ensino. |
+| Estudante independente | Estudantes que não estão vinculados a uma instituição de ensino. |
+| Estudante dependente | Estudantes que estão vinculados a uma instituição de ensino. |
+
+## 3.2 REQUISITOS FUNCIONAIS
+|RF01-O sistema deve permitir o cadastro de conta institucional para acessar o sistema|
+| ---------------- |
+|**Prioridade:** ( ) Desejável ( x ) Essencial ( ) Importante|
+
+
 
