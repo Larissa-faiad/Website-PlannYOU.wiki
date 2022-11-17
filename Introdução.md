@@ -70,3 +70,38 @@ A prioridade de cada RF e RNF pode ser classificada como “essencial”, “imp
 | ---------------- |
 |**Prioridade:** ( ) Desejável ( ) Essencial ( x ) Importante|
 
+
+## 3.3 REQUISITOS NÃO FUNCIONAIS
+|RNF01- O sistema deve operar via interface web|
+| ---------------- |
+|**Prioridade:** ( ) Desejável ( x ) Essencial ( ) Importante|
+
+|RNF02- O sistema deve armazenar informações em banco de dados MySQL|
+| ---------------- |
+|**Prioridade:** ( ) Desejável ( x ) Essencial ( ) Importante|
+
+|RNF03- O back-end do sistema deve ser desenvolvido em node.js|
+| ---------------- |
+|**Prioridade:** ( ) Desejável ( x ) Essencial ( ) Importante|
+
+|RNF04- O front-end do sistema deve ser desenvolvido em react|
+| ---------------- |
+|**Prioridade:** ( ) Desejável ( x ) Essencial ( ) Importante|
+
+|RNF05- Todos os controles de interface devem ter um campo de ajuda associado|
+| ---------------- |
+|**Prioridade:** ( x ) Desejável ( ) Essencial ( ) Importante|
+
+## 3.4 REGRAS DE NEGÓCIO
+|RN01- O cliente terá 7 dias de teste gratuito para os recursos da plataforma|
+| ---------------- |
+|**Prioridade:** ( x ) Desejável ( ) Essencial ( ) Importante|
+
+|RN02- O estudante deverá efetuar o quiz para acessar o conteúdo da plataforma|
+| ---------------- |
+|**Prioridade:** ( x ) Desejável ( ) Essencial ( ) Importante|
+
+
+# 4 DIAGRAMAS DE CASOS DE USO
+![alt text](https://github.com/pjuliaa/Imagens/blob/main/Captura%20de%20tela%202022-11-16%20220722.png)
+
