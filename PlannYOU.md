@@ -125,3 +125,4 @@ A prioridade de cada RF e RNF pode ser classificada como “essencial”, “imp
 1- https://www.markdownguide.org/cheat-sheet/
 2- https://www.guiaempreendedor.com/guia/o-que-business-model-canvas
 3- https://codificar.com.br/requisitos-funcionais-nao-funcionais/
+4- https://spotifyapp.github.io/Spotify/Modulos/Modelagem/especificacao-suplementar/
