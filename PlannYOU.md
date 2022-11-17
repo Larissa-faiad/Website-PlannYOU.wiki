@@ -9,7 +9,7 @@ Esta seção tem por objetivo documentar o projeto referente ao trabalho de conc
 | **A solução seria...** | Criar uma plataforma que direcione o(a) estudante ao método de estudos personalizado mais eficaz, auxiliar na organização de matérias e conteúdos por período de tempo, ciclar intervalos de estudo, lembrar o estudante de afazeres e das datas importantes e aumentar o foco em atividades selecionadas. |
 
 ## 1.2 BUSINESS MODEL CANVAS
-![alt text] (https://github.com/pjuliaa/imagens2/blob/main/CANVAS.png)
+![alt text](https://github.com/pjuliaa/imagens2/blob/main/CANVAS.png)
 
 ## 1.3 VISÃO GERAL DA SOLUÇÃO
 · É proposto o desenvolvimento de um sistema de estudos, que vai organizar as disciplinas e conteúdos estudados, a estudar e a revisar, criar cronogramas, atividades e simulados personalizados e unificar a organização dos estudos. O objetivo do sistema é tonar mais rápido o processo de estudo e garantir menos desgaste do aluno até o alcance dos objetivos, ao mesmo tempo possibilitar melhor controle das de desempenho por parte do estudante e/ou da instituição. Deverão ser gerados os seguintes relatórios: desempenho de estudo por conteúdo e disciplina, que serão analisados por meio de atividades, simulados e quizes. O sistema deverá permitir o acesso de informações de desempenho dos alunos às respectivas instituições vinculadas. Após a contratação da plataforma, o cliente possui 7 dias para teste gratuito.
