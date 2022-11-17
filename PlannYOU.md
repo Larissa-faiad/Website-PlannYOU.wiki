@@ -99,7 +99,23 @@ A prioridade de cada RF e RNF pode ser classificada como “essencial”, “imp
 
 |RN02- O estudante deverá efetuar o quiz para acessar o conteúdo da plataforma|
 | ---------------- |
+|**Prioridade:** ( ) Desejável ( ) Essencial ( x ) Importante|
+
+|RN03- Serão aceitos pagamentos via pix, cartões de crédito e boleto|
+| ---------------- |
+|**Prioridade:** ( ) Desejável ( ) Essencial ( x ) Importante|
+
+|RN04- As informações serão atualizadas diariamente as instituições|
+| ---------------- |
 |**Prioridade:** ( x ) Desejável ( ) Essencial ( ) Importante|
+
+|RN05- O software estará de acordo com as leis LGPD e as leis vigentes do seu ramo|
+| ---------------- |
+|**Prioridade:** ( ) Desejável ( x ) Essencial ( ) Importante|
+
+|RN06- Tratamento dos dados|
+| ---------------- |
+|**Prioridade:** ( ) Desejável ( x ) Essencial ( ) Importante|
 
 
 # 4 DIAGRAMAS DE CASOS DE USO
